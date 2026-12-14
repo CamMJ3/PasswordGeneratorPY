@@ -31,7 +31,13 @@ def add_credential(credentials):
     option = input("\nDo you wish to generate a password? (Y/N): ").lower()
 
     if option == "y":
-        length = int(input("Enter the length of your desired password: "))
+        try:
+            length = int(
+                input("Enter the length of your desired password (4 or more): ")
+            )
+        except ValueError:
+            print("Answer only with numbers.")
+            return
 
         if length < 4:
             print("The password must be at least 4 characters long. Try again!")

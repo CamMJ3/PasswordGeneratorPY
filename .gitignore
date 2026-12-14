@@ -20,3 +20,7 @@ Thumbs.db
 env/
 venv/
 ENV/
+
+########## User and password data ##########
+
+data/
